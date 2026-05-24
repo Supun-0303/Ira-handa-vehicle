@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ira Handa - Premium Vehicle Dealership</title>
+    <link rel="stylesheet" href="vehicle-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">Ira Handa Importers</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#inventory">Inventory</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#financing">Financing</a></li>
+            </ul>
+            <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Welcome to Ira Handa Importers</h1>
+            <p>Your trusted destination for premium vehicles</p>
+            <button class="cta-button" onclick="scrollToInventory()">Browse Inventory</button>
+        </div>
+    </section>
+
+    <!-- Features Section with 5 Images -->
+    <section class="features">
+        <div class="container">
+            <h2>Why Choose Ira Handa Importers?</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <img src="premium.jpg" alt="Luxury Cars">
+                    <h3>Premium Selection</h3>
+                    <p>Wide range of luxury and economy vehicles</p>
+                </div>
+                <div class="feature-card">
+                    <img src="latest.jpg" alt="Sports Car">
+                    <h3>Latest Models</h3>
+                    <p>2024-2026 model year vehicles in stock</p>
+                </div>
+                <div class="feature-card">
+                    <img src="bestprice.jpg" alt="SUV">
+                    <h3>Best Prices</h3>
+                    <p>Competitive pricing with financing options</p>
+                </div>
+                <div class="feature-card">
+                    <img src="Electric.jpg" alt="Electric Car">
+                    <h3>Electric Vehicles</h3>
+                    <p>Eco-friendly options for sustainable driving</p>
+                </div>
+                <div class="feature-card">
+                    <img src="preowned.jpg" alt="Certified Pre-owned">
+                    <h3>Certified Pre-Owned</h3>
+                    <p>Quality inspected used vehicles with warranty</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inventory Table with Data -->
+    <section id="inventory" class="inventory">
+        <div class="container">
+            <h2>Current Inventory</h2>
+            <div class="table-responsive">
+                <table class="inventory-table">
+                    <thead>
+                        <tr>
+                            <th>Maanufacturer & Model</th>
+                            <th>Year</th>
+                            <th>Type</th>
+                            <th>Mileage</th>
+                            <th>Price</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>BMW X5</td>
+                            <td>2025</td>
+                            <td>SUV</td>
+                            <td>5,200 mi</td>
+                            <td>Rs 12,500,000</td>
+                            <td><span class="status available">Available</span></td>
+                        </tr>
+                        <tr>
+                            <td>Tesla Model 3</td>
+                            <td>2026</td>
+                            <td>Sedan</td>
+                            <td>1,800 mi</td>
+                            <td>Rs 16,500,000</td>
+                            <td><span class="status available">Available</span></td>
+                        </tr>
+                        <tr>
+                            <td>Mercedes-Benz GLE</td>
+                            <td>2024</td>
+                            <td>SUV</td>
+                            <td>12,400 mi</td>
+                            <td>Rs 10,000,000</td>
+                            <td><span class="status sold">Sold</span></td>
+                        </tr>
+                        <tr>
+                            <td>Audi A4</td>
+                            <td>2025</td>
+                            <td>Sedan</td>
+                            <td>8,900 mi</td>
+                            <td>Rs 9,500,000</td>
+                            <td><span class="status available">Available</span></td>
+                        </tr>
+                        <tr>
+                            <td>Porsche Cayenne</td>
+                            <td>2026</td>
+                            <td>SUV</td>
+                            <td>2,100 mi</td>
+                            <td>Rs 119,500,000</td>
+                            <td><span class="status reserved">Reserved</span></td>
+                        </tr>
+                        <tr>
+                            <td>Honda Accord</td>
+                            <td>2025</td>
+                            <td>Sedan</td>
+                            <td>15,600 mi</td>
+                            <td>Rs 11,450,000</td>
+                            <td><span class="status available">Available</span></td>
+                        </tr>
+                        <tr>
+                            <td>Lancer cs1</td>
+                            <td>2000</td>
+                            <td>Sedan</td>
+                            <td>19,0000 mi</td>
+                            <td>Rs5,550,000</td>
+                            <td><span class="status available">Available</span></td>
+                        </tr>
+                        <tr>
+                            <td>Landrover Defender 110</td>
+                            <td>2015</td>
+                            <td>SUV</td>
+                            <td>20,400 mi</td>
+                            <td>Rs 25,000,000</td>
+                            <td><span class="status sold">Sold</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services List (Unordered) -->
+    <section id="about" class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services-content">
+                <ul class="services-list">
+                    <li>New and Pre-Owned Vehicle Sales</li>
+                    <li>Trade-In Appraisals</li>
+                    <li>Financing and Lease Options</li>
+                    <li>Extended Warranty Programs</li>
+                    <li>Professional Vehicle Inspection</li>
+                    <li>Delivery and Registration Assistance</li>
+                    <li>After-Sales Support</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with Calculator (JavaScript Function) -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <div class="contact-card">
+                    <h3>Visit Us</h3>
+                    <p>No 10 ,Mathugama Road,<br>Horana , Sri Lanka</p>
+                </div>
+                <div class="contact-card">
+                    <h3>Call Us</h3>
+                    <p>077-177 7700<br>Mon-Sat: 9AM - 7PM</p>
+                </div>
+                <div class="contact-card">
+                    <h3>✉️ Email Us</h3>
+                    <p>Irahandaimporters@irm.lk<br>sales@irahanda.lk</p>
+                </div>
+            </div>
+            
+            <!-- JavaScript Calculator -->
+            <div class="calculator">
+                <h3>Monthly Payment Calculator</h3>
+                <div class="calc-inputs">
+                    <input type="number" id="carPrice" placeholder="Vehicle Price (Rs)" value="5000000">
+                    <input type="number" id="downPayment" placeholder="Down Payment (Rs)" value="1000000">
+                    <input type="number" id="interestRate" placeholder="Interest Rate (%)" value="5.5">
+                    <input type="number" id="loanTerm" placeholder="Loan Term (months)" value="60">
+                </div>
+                <button class="calc-button" onclick="calculatePayment()">Calculate Payment</button>
+                <div id="result" class="result"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer with 5+ Hyperlinks -->
+    <footer id="financing">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#inventory">Inventory</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="https://www.example.com/financing">Financing Options</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="https://www.example.com/warranty">Warranty Info</a></li>
+                        <li><a href="https://www.example.com/insurance">Insurance</a></li>
+                        <li><a href="https://www.example.com/faq">FAQ</a></li>
+                        <li><a href="https://www.example.com/blog">Blog</a></li>
+                        <li><a href="https://www.example.com/careers">Careers</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 Ira Handa Importers. All rights reserved.</p>
+            <p>Your trusted vehicle dealership since 2010</p>
+        </div>
+    </footer>
+
+    <button id="chatToggle" class="chat-toggle" aria-label="Open chat assistant" onclick="toggleChatbot()">💬</button>
+    <section id="chatbot" class="chatbot" aria-live="polite" aria-label="Website chat assistant">
+        <div class="chat-header">
+            <h3>Ira Handa Assistant</h3>
+            <button class="chat-close" aria-label="Close chat" onclick="toggleChatbot()">✕</button>
+        </div>
+        <div id="chatMessages" class="chat-messages">
+            <div class="chat-message bot">Hi! I can help with inventory, financing, contact details, and opening hours.</div>
+        </div>
+        <div class="chat-input-wrap">
+            <input type="text" id="chatInput" placeholder="Ask a question..." maxlength="250">
+            <button type="button" id="chatSend" onclick="sendChatMessage()">Send</button>
+        </div>
+    </section>
+
+    <script src="vehicle-script.js"></script>
+</body>
+</html>
